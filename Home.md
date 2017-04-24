@@ -13,5 +13,6 @@ The classes are:
 * **SetMate**:  has very little around it yet, but tunes are often recorded in groups as sets of 2-3 tunes.  We don't have full information on these, but are recording the co-occurrence of tunes.  This should probably change to tune id's instead of names, but we'll likely refactor it later given time.
 * **TuneMeasureLoc** is a join table that enables measures to be transposed and ordered within a tune to reconstruct the original tune.
 
+The data folder contains the tuneData.txt with most of the information on the titles, recordings, ids, also-known-as names, co-recordings (set).  The directory below that contains the abc for the different versions of each tune listed by TuneId.  These were extracted from theSession.org using the python scripts included.
 
 
