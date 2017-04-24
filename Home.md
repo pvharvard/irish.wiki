@@ -1,5 +1,4 @@
-Welcome to the irish wiki!
-Irish Music Analysis System
+**Irish Music Analysis System**
 
 Proposal
 The electronic world has transformed the Irish music community and provided music editors, databases, and even tune finders.   Current databases such as http://thesession.org (Links to an external site.)Links to an external site. provide 1000s of songs in ABC notation (abcnotation.com/wiki/abc:standard:v2.1) often with many variations.   Two limitations are: 
